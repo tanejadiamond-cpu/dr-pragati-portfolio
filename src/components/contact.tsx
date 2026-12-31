@@ -142,8 +142,6 @@ export default function Contact() {
               All rights reserved.
             </span>
 
-            <span>Professional Academic Portfolio</span>
-
             <span className="footer-credit">
               Designed by Diamond Taneja ·{" "}
               <a href="mailto:tanejadiamond@gmail.com">
