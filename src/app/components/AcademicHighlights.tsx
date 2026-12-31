@@ -36,7 +36,7 @@ export default function AcademicHighlights() {
                 <p>{award.description}</p>
               </div>
 
-              <span className="award-year">{award.year}</span>
+              <span className="award-year"></span>
             </article>
           ))}
         </div>
