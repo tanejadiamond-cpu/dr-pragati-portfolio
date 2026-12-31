@@ -16,25 +16,32 @@ const career = [
     current: true,
   },
   {
-    period: "August 2023 – August 2024",
+    period: "2024 – 2026",
+    title: "Consultant Interventional Radiologist",
+    institution: "Mittal Hospital & Research Centre, Ajmer",
+    description:
+      "Clinical care as a consultant in interventional radiology.",
+  },
+  {
+    period: "2023 – 2024",
     title: "Fellowship in Vascular and Interventional Radiology",
     institution: "Max Super Speciality Hospital, Saket, New Delhi",
     description:
       "Specialized fellowship training in vascular and interventional radiology.",
   },
   {
-    period: "JUN 2023 — AUG 2023",
-    title: "Senior Resident",
-    institution: "JLN Medical College, Ajmer",
-    description:
-      "Clinical and academic experience in Radiodiagnosis.",
-  },
-  {
-    period: "AUG 2022 — JUN 2023",
+    period: "2022 – 2023",
     title: "Senior Resident",
     institution: "SMS Medical College, Jaipur",
     description:
       "Clinical and academic experience in Radiodiagnosis.",
+  },
+  {
+    period: "2019 – 2022",
+    title: "MD Radiodiagnosis",
+    institution: "SMS Medical College, Jaipur",
+    description:
+      "Postgraduate medical training in Radiodiagnosis.",
   },
 ];
 
