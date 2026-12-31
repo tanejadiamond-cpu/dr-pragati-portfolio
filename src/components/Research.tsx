@@ -118,7 +118,6 @@ export default function Research() {
           <div className="research-group">
             <div className="research-group-heading">
               <h3>Published Research</h3>
-              <span>01 — JOURNAL ARTICLES</span>
             </div>
 
             {journalPapers.map((paper, index) => (
@@ -161,7 +160,6 @@ export default function Research() {
           <div className="research-group">
             <div className="research-group-heading">
               <h3>Clinical Case Studies</h3>
-              <span>02 — CASE CONTRIBUTIONS</span>
             </div>
 
             {caseReports.map((item, index) => (
@@ -236,7 +234,6 @@ export default function Research() {
           <div className="research-group">
             <div className="research-group-heading">
               <h3>Oral Presentations</h3>
-              <span>01 — ACADEMIC PRESENTATIONS</span>
             </div>
 
             {oralPresentations.map((item, index) => (
@@ -250,7 +247,6 @@ export default function Research() {
           <div className="research-group">
             <div className="research-group-heading">
               <h3>Poster Presentations</h3>
-              <span>02 — SCIENTIFIC POSTERS</span>
             </div>
 
             {posterPresentations.map((item, index) => (
