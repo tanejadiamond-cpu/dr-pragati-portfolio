@@ -1,0 +1,33 @@
+
+:root {
+  --navy: #14263D;
+  --teal: #398C91;
+  --ivory: #FAFAF7;
+  --gold: #C3A46B;
+  --text: #263442;
+  --muted: #687583;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--ivory);
+  color: var(--text);
+  font-family: Arial, sans-serif;
+}
+
+a {
+  text-decoration: none;
+}
+
+::selection {
+  background: var(--teal);
+  color: white;
+}
