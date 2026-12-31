@@ -35,8 +35,17 @@ function Navbar() {
           className="logo"
           onClick={() => setIsMenuOpen(false)}
         >
-          <span className="logo-main">DR. PRAGATI</span>
-          <span className="logo-sub">GAKHER PARASHAR</span>
+          <Image
+            src="/images/dr-pragati-logo.png"
+            alt=""
+            width={48}
+            height={48}
+            className="navbar-brand-image"
+          />
+          <span className="navbar-brand-copy">
+            <span className="logo-main">DR. PRAGATI</span>
+            <span className="logo-sub">GAKHER PARASHAR</span>
+          </span>
         </a>
 
         <div className="nav-links">
