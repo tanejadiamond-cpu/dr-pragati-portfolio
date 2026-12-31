@@ -168,11 +168,6 @@ function Hero() {
             />
         </div>
 
-          <div className="image-caption">
-            <span>01 / PROFESSIONAL PROFILE</span>
-            <span>JAIPUR, INDIA</span>
-          </div>
-
         </motion.div>
 
       </div>

@@ -313,15 +313,6 @@
   color: var(--teal);
 }
 
-.image-caption {
-  display: flex;
-  justify-content: space-between;
-  margin-top: 15px;
-  font-size: 10px;
-  letter-spacing: 1px;
-  color: var(--muted);
-}
-
 /* RESPONSIVE */
 
 @media (max-width: 768px) {
