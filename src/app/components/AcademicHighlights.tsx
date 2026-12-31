@@ -3,7 +3,6 @@ const awards = [
     title: "Gold Medalist – MBBS",
     description:
       "Academic distinction during Bachelor of Medicine and Bachelor of Surgery.",
-    year: "MBBS",
   },
 ];
 

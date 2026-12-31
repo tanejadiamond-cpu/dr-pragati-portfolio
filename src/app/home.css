@@ -732,23 +732,10 @@
 
 .journey-heading h2 {
   font-family: Georgia, serif;
-  font-size: clamp(36px, 4vw, 50px);
-  line-height: 1.2;
+  font-size: clamp(42px, 5.2vw, 60px);
+  line-height: 1.15;
   color: var(--navy);
-  margin: 20px 0;
-}
-
-.journey-heading h2 span {
-  color: var(--teal);
-}
-
-.journey-heading > p {
-  color: var(--muted);
-  font-size: 15px;
-  line-height: 1.8;
-  max-width: 550px;
-  margin-left: auto;
-  margin-right: auto;
+  margin: 0;
 }
 
 .journey-layout {
@@ -757,19 +744,21 @@
   gap: 75px;
 }
 
-.timeline-column > h3,
 .education-column > h3 {
   display: flex;
   align-items: center;
   gap: 12px;
   color: var(--navy);
   font-family: Georgia, serif;
-  font-size: 25px;
+  font-size: clamp(42px, 5.2vw, 60px);
+  line-height: 1.15;
   margin-bottom: 35px;
 }
 
-.timeline-column > h3 svg,
 .education-column > h3 svg {
+  width: 32px;
+  height: 32px;
+  flex-shrink: 0;
   color: var(--teal);
 }
 
@@ -927,8 +916,9 @@
     overflow-wrap: anywhere;
   }
 
-  .journey-heading h2 {
-    font-size: 35px;
+  .journey-heading h2,
+  .education-column > h3 {
+    font-size: clamp(32px, 6vw, 42px);
   }
 }
 

@@ -1,7 +1,6 @@
 
 import {
   GraduationCap,
-  Building2,
   Award,
   BookOpen,
 } from "lucide-react";
@@ -66,29 +65,12 @@ export default function Journey() {
       <div className="container">
 
         <div className="journey-heading">
-          <span className="section-label">
-            THE PROFESSIONAL JOURNEY
-          </span>
-
-          <h2>
-            Education, Experience &<br />
-            <span>Academic Excellence.</span>
-          </h2>
-
-          <p>
-            A professional journey shaped by medical education,
-            specialized training and academic experience.
-          </p>
+          <h2>Professional Experience</h2>
         </div>
 
         <div className="journey-layout">
 
           <div className="timeline-column">
-            <h3>
-              <Building2 size={22} />
-              Professional Experience
-            </h3>
-
             <div className="timeline">
               {career.map((item, index) => (
                 <div className="timeline-item" key={index}>
