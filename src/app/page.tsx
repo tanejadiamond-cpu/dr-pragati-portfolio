@@ -48,7 +48,7 @@ function Navbar() {
         </div>
 
         <a href="#contact" className="nav-contact">
-          Let's Connect
+          Connect
           <ArrowUpRight size={16} />
         </a>
 
@@ -83,7 +83,7 @@ function Navbar() {
           className="mobile-nav-contact"
           onClick={() => setIsMenuOpen(false)}
         >
-          Let&apos;s Connect
+          Connect
           <ArrowUpRight size={16} />
         </a>
       </div>
