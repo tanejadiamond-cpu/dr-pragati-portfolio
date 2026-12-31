@@ -44,7 +44,7 @@ export default function Contact() {
                 <div>
                   <GraduationCap size={20} />
                   <span>
-                    Assistant Professor · Interventional Radiology
+                    Assistant Professor In Department of Radio-diagnosis
                   </span>
                 </div>
 
@@ -74,14 +74,6 @@ export default function Contact() {
                   <Mail size={19} />
                   <div>
                     <small>EMAIL</small>
-                  </div>
-                  <ArrowUpRight size={17} />
-                </a>
-
-                <a href="tel:+919610810847">
-                  <Phone size={19} />
-                  <div>
-                    <small>PHONE</small>
                   </div>
                   <ArrowUpRight size={17} />
                 </a>
