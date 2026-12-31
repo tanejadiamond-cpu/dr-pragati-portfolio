@@ -38,7 +38,7 @@ export default function About() {
             </h3>
 
             <p>
-              Dr. Pragati Gakhar Parashar is a Gold Medalist
+              Dr. Pragati Gakher Parashar is a Gold Medalist
               and Assistant Professor with qualifications in
               MBBS and MD Radiodiagnosis, along with specialized
               fellowship training in Vascular and Interventional

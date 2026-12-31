@@ -36,7 +36,7 @@ function Navbar() {
           onClick={() => setIsMenuOpen(false)}
         >
           <span className="logo-main">DR. PRAGATI</span>
-          <span className="logo-sub">GAKHAR PARASHAR</span>
+          <span className="logo-sub">GAKHER PARASHAR</span>
         </a>
 
         <div className="nav-links">
@@ -113,7 +113,7 @@ function Hero() {
           <h1>
             Dr. Pragati
             <br />
-            Gakhar <span>Parashar</span>
+            Gakher <span>Parashar</span>
           </h1>
 
           <h2>Gold Medalist</h2>
@@ -121,7 +121,7 @@ function Hero() {
           <p className="designation">
             Assistant Professor
             <span>|</span>
-            Interventional Radiology
+            Interventional Radiologist
           </p>
 
           <p className="hero-description">
@@ -161,7 +161,7 @@ function Hero() {
          <div className="hero-image">
             <Image
                 src="/images/pragati-portrait.webp.jpeg"
-                alt="Dr. Pragati Gakhar Parashar"
+                alt="Dr. Pragati Gakher Parashar"
                 fill
                 preload
                 className="doctor-portrait"

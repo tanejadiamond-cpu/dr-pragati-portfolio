@@ -26,7 +26,7 @@ export default function Contact() {
 
               <h2>
                 Connect to<br />
-                <span>Dr. Pragati Gakhar</span>
+                <span>Dr. Pragati Gakher</span>
               </h2>
 
               <p>
@@ -119,7 +119,7 @@ export default function Contact() {
                   DR. PRAGATI
                 </span>
                 <span className="logo-sub">
-                  GAKHAR PARASHAR
+                  GAKHER PARASHAR
                 </span>
               </a>
 
@@ -146,7 +146,7 @@ export default function Contact() {
 
           <div className="footer-bottom">
             <span>
-              © {new Date().getFullYear()} Dr. Pragati Gakhar Parashar.
+              © {new Date().getFullYear()} Dr. Pragati Gakher Parashar.
               All rights reserved.
             </span>
 

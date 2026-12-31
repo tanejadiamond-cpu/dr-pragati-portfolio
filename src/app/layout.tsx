@@ -6,9 +6,9 @@ import "./global.css";
 import "./home.css";
 
 export const metadata: Metadata = {
-  title: "Dr. Pragati Gakhar Parashar | Interventional Radiologist",
+  title: "Dr. Pragati Gakher Parashar | Interventional Radiologist",
   description:
-    "Professional portfolio of Dr. Pragati Gakhar Parashar, Gold Medalist and Assistant Professor in Interventional Radiology.",
+    "Professional portfolio of Dr. Pragati Gakher Parashar, Gold Medalist and Assistant Professor in Interventional Radiology.",
 };
 
 export default function RootLayout({
