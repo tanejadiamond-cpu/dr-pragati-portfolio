@@ -143,6 +143,13 @@ export default function Contact() {
             </span>
 
             <span>Professional Academic Portfolio</span>
+
+            <span className="footer-credit">
+              Designed by Diamond Taneja ·{" "}
+              <a href="mailto:tanejadiamond@gmail.com">
+                tanejadiamond@gmail.com
+              </a>
+            </span>
           </div>
 
         </div>

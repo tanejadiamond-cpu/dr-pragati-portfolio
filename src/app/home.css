@@ -1499,10 +1499,20 @@
   border-top: 1px solid #344456;
   padding-top: 22px;
   display: flex;
+  flex-wrap: wrap;
   justify-content: space-between;
   gap: 15px;
   color: #aab8c5;
   font-size: 11px;
+}
+
+.footer-credit a {
+  color: #75b9b5;
+  text-decoration: none;
+}
+
+.footer-credit a:hover {
+  color: #ffffff;
 }
 
 @media (max-width: 768px) {
