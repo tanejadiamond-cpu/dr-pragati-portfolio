@@ -1,4 +1,15 @@
-const journalPapers = [
+type JournalPaper = {
+  year: string;
+  type: string;
+  title: string;
+  authors: string;
+  journal: string;
+  detail?: string;
+  doi?: string;
+  url?: string;
+};
+
+const journalPapers: JournalPaper[] = [
   {
     year: "2020",
     type: "ORIGINAL RESEARCH",
@@ -28,6 +39,20 @@ const journalPapers = [
     detail: "Volume 11, Issue 1 · Pages 26–27",
     doi: "10.36106/ijsr/5212351",
     url: "https://doi.org/10.36106/ijsr/5212351",
+  },
+  {
+    year: "2025",
+    type: "CASE REPORT",
+    title: "Late Onset Hepatic Encephalopathy after Living Donor Liver Transplant: Successful Reversal by Plug Embolization of Shunt—A Report of Two Cases",
+    authors: "Shahnawaz Bashir, Dibya Praharaj, Adnan Khan, Subash Gupta, Pragati Gakher",
+    journal: "Journal of Clinical Interventional Radiology",
+  },
+  {
+    year: "2026",
+    type: "ORIGINAL RESEARCH",
+    title: "Nonoverlapping Peritumoral CT Radiomics and Overall Survival in TACE-treated Hepatocellular Carcinoma: An Exploratory Association Study with Selection-aware Internal Validation",
+    authors: "Alok Verma, Naman Gupta, Pragati Gakher, Rahul Bhatt, Naresh Kumar Mangalhara, Shashank Sharma, Ayush Khandelwal, Meenu Bagarhatta, Anu Bhandari",
+    journal: "Academic Radiology",
   },
 ];
 
@@ -97,7 +122,7 @@ export default function Research() {
             </div>
 
             {journalPapers.map((paper, index) => (
-              <article className="research-entry" key={paper.doi}>
+              <article className="research-entry" key={paper.doi ?? paper.title}>
                 <span className="research-index">
                   0{index + 1}
                 </span>
@@ -114,17 +139,20 @@ export default function Research() {
                   </p>
 
                   <p className="research-journal">
-                    {paper.journal} · {paper.detail}
+                    {paper.journal}
+                    {paper.detail && ` · ${paper.detail}`}
                   </p>
 
-                  <a
-                    href={paper.url}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="research-link"
-                  >
-                    VIEW PUBLICATION ↗
-                  </a>
+                  {paper.url && (
+                    <a
+                      href={paper.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="research-link"
+                    >
+                      VIEW PUBLICATION ↗
+                    </a>
+                  )}
                 </div>
               </article>
             ))}
