@@ -1024,14 +1024,20 @@
   }
 
   .award-item {
-    align-items: flex-start;
+    display: grid;
+    grid-template-columns: 30px minmax(0, 1fr);
+    align-items: start;
     gap: 15px;
-    flex-wrap: wrap;
+  }
+
+  .award-item h3 {
+    font-size: clamp(18px, 5.2vw, 21px);
   }
 
   .award-year {
-    width: 100%;
-    margin-left: 45px;
+    grid-column: 2;
+    width: auto;
+    margin-left: 0;
   }
 
 }
