@@ -201,11 +201,6 @@ export default function Research() {
                   <li key={item}>{item}</li>
                 ))}
               </ul>
-
-              <small>
-                Full journal and bibliographic details for these
-                published case reports will be added soon.
-              </small>
             </div>
           </div>
         </div>
