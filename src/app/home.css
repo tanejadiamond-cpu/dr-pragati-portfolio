@@ -319,6 +319,18 @@
 
 }
 
+@media (max-width: 650px) {
+  .hero .eyebrow {
+    display: block;
+    font-size: 10px;
+    letter-spacing: 1.4px;
+  }
+
+  .hero .eyebrow-line {
+    display: none;
+  }
+}
+
 
 /* ABOUT SECTION */
 
