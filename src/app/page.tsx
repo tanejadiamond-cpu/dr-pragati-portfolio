@@ -146,7 +146,7 @@ function Hero() {
           <div className="credentials">
             MBBS <span>•</span>
             MD Radiodiagnosis <span>•</span>
-            FVIR
+            Fellowship in Vascular and Interventional Radiology
           </div>
 
         </motion.div>

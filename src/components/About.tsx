@@ -74,7 +74,7 @@ export default function About() {
                 <Microscope size={25} />
                 <div>
                   <strong>Specialized Training</strong>
-                  <span>FVIR</span>
+                  <span>Fellowship in Vascular and Interventional Radiology</span>
                 </div>
               </div>
 

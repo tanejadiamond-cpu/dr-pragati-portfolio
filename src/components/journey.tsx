@@ -48,8 +48,8 @@ const education = [
     institution: "SMS Medical College, Jaipur",
   },
   {
-    degree: "FVIR",
-    institution: "Fellowship in Vascular & Interventional Radiology",
+    degree: "Fellowship in Vascular and Interventional Radiology",
+    institution: "Max Super Speciality Hospital, Saket, New Delhi",
   },
 ];
 
